@@ -35,4 +35,39 @@
 
 - Twos Complement
   - conversion between positive/negative denary and twos complement binary
+
+# Validation and Verification
+
+## Validation
+
+**Validation** is automatically done by program to ensure **reasonable** data is input.
+
+- range check
+  - check numeric value is in between upper and lower bound
+  - e.g. check student mark input is between 0 and 100
+- length checks
+  - check how many characters the input has 
+    - require an exact length, e.g. Chinese phone number require a length of 11
+    - require length inside a range, e.g. family name could be between 2 and 30 characters.
+- type checks
+  - check the input is of a given data type
+    - e.g. number of brothers and sisters should be integer
+- presence checks
+  - check the input is not empty
+- format checks
+  - check the input is in a given format, e.g. student number in scie start with a letter 's', follow by 5 numbers, a valid example is s23333
+- check digits
+  - use the last digit to confirm the whole sequence is correct
+  - a example is ISBN, covered in other chapter
+
+## Verification
+
+**Verification** is used to ensure the input is accurately entered. It requires the effort of the user.
+
+- Screen/visual check
+  - let the user to look at the input to make sure it is correct.
+  - e.g. in wechat when you enter the amount of transfer, the amount pop up on the screen and let you check it again before you proceed.
+- double entry
+  - let the user input twice, and check if the inputs are the same
+  - e.g. let the user input password twice when create an account.
   
