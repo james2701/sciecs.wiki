@@ -36,7 +36,7 @@
 - Twos Complement
   - conversion between positive/negative denary and twos complement binary
 
-# Validation and Verification
+# 7 Validation and Verification
 
 ## Validation
 
