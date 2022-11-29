@@ -174,7 +174,7 @@ or resolution
   - each column is designated to one variable
   - could have another column for outputs
 
-# pseudocode & python writing
+# 8 pseudocode & python writing
 
 - code run in sequence, one line at a time
 - data types:
