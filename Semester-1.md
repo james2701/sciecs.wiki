@@ -250,7 +250,7 @@ or resolution
   - logic expression
   - truth table
 
-- complete all three frpm a problem statement
+- complete all three from a problem statement
 - types of logic gate
 
 ![logic gate](https://user-images.githubusercontent.com/24235850/204453786-bb36ed00-4459-4c2f-b9eb-c66ffabd1dc3.png)
