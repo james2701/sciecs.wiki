@@ -239,7 +239,9 @@ or resolution
     - python: `"Hello"[1:4]` return "ell"
       - first number is the start index, first character has index 0
       - second number is the end index, character at this index excluded in substring
+- flow chart
 
+![flow chart](https://user-images.githubusercontent.com/24235850/204455632-7b9e5d08-eca8-4402-8a79-0debf5e9c6ed.png)
 
 # 10 logic gates
 
