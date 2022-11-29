@@ -245,7 +245,7 @@ or resolution
 
 # 10 logic gates
 
-- complete the rest of three from one of
+- complete the rest from one of
   - logic circuit
   - logic expression
   - truth table
