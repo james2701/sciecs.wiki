@@ -253,7 +253,7 @@ or resolution
 - key points
   - Do NOT simplify the circuits
   - Use a dot to show a junction in circuit
-  - To complete a truth table, add labels to middle outputs, work ou middle outputs first
+  - To complete a truth table, add labels to middle outputs, work out middle outputs first
 
 - types of logic gate
 
