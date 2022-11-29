@@ -250,7 +250,7 @@ or resolution
 
 - complete all three frpm a problem statement
 - types of logic gate
-- 
+
 ![logic gate](https://user-images.githubusercontent.com/24235850/204453228-51ca636b-a365-453e-936b-9cdf18aa4822.png)
 
 
