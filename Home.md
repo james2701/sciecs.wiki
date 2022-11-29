@@ -241,7 +241,7 @@ or resolution
       - second number is the end index, character at this index excluded in substring
 
 
-## 10 logic gates
+# 10 logic gates
 
 - complete the rest of three from one of
   - logic circuit
