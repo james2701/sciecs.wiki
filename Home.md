@@ -251,6 +251,4 @@ or resolution
 - complete all three frpm a problem statement
 - types of logic gate
 
-![logic gate](https://user-images.githubusercontent.com/24235850/204453409-f1a89802-b95e-4621-98cf-e9a74fbb5bb6.png)
-
-
+![logic gate](https://user-images.githubusercontent.com/24235850/204453786-bb36ed00-4459-4c2f-b9eb-c66ffabd1dc3.png)
