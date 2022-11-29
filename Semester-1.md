@@ -249,6 +249,8 @@ or resolution
   - logic circuit
   - logic expression
   - truth table
+- Do NOT simplify the circuits
+- Use a dot to show a junction in circuit
 
 - complete all three from a problem statement
 - types of logic gate
