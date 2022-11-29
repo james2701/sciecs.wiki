@@ -249,12 +249,12 @@ or resolution
   - logic circuit
   - logic expression
   - truth table
+  - all three from a problem statement
 - key points
   - Do NOT simplify the circuits
   - Use a dot to show a junction in circuit
   - To complete a truth table, add labels to middle outputs, work ou middle outputs first
 
-- complete all three from a problem statement
 - types of logic gate
 
 ![logic gate](https://user-images.githubusercontent.com/24235850/204453786-bb36ed00-4459-4c2f-b9eb-c66ffabd1dc3.png)
